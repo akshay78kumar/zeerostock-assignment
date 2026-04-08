@@ -1,0 +1,14 @@
+[
+  { "id": 1, "productName": "Office Chair", "category": "Furniture", "price": 120, "supplier": "ABC Traders" },
+  { "id": 2, "productName": "Standing Desk", "category": "Furniture", "price": 280, "supplier": "Nashik Supplies" },
+  { "id": 3, "productName": "Wireless Mouse", "category": "Electronics", "price": 25, "supplier": "Tech Source" },
+  { "id": 4, "productName": "USB Keyboard", "category": "Electronics", "price": 40, "supplier": "Tech Source" },
+  { "id": 5, "productName": "Printer Paper Pack", "category": "Stationery", "price": 15, "supplier": "Paper Hub" },
+  { "id": 6, "productName": "Notebook Set", "category": "Stationery", "price": 12, "supplier": "Paper Hub" },
+  { "id": 7, "productName": "LED Monitor 24", "category": "Electronics", "price": 180, "supplier": "Screen Mart" },
+  { "id": 8, "productName": "Storage Cabinet", "category": "Furniture", "price": 210, "supplier": "ABC Traders" },
+  { "id": 9, "productName": "Desk Lamp", "category": "Electronics", "price": 35, "supplier": "Light House" },
+  { "id": 10, "productName": "Whiteboard Marker Set", "category": "Stationery", "price": 9, "supplier": "Write Well" },
+  { "id": 11, "productName": "Reception Sofa", "category": "Furniture", "price": 450, "supplier": "Nashik Supplies" },
+  { "id": 12, "productName": "Calculator", "category": "Electronics", "price": 22, "supplier": "Edu Tech" }
+]

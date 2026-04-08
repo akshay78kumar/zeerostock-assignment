@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: zeerostock-part-a-backend
+    env: node
+    rootDir: part-a-inventory-search/backend
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+
+  - type: web
+    name: zeerostock-part-b-backend
+    env: node
+    rootDir: part-b-inventory-database
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
